@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/savrys/devops-ci-app"
+app_tag: "443c44d0fecd6c11e903f86bbbd1ef388d6faf46"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
